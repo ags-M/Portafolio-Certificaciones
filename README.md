@@ -6,13 +6,6 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 *Hello! I am Alejandro Gustavo Sabatini. This repository documents my continuous learning path, combining theory and practice in technology.*
 
 <img width="1274" height="743" alt="El_Nuevo_Programador" src="https://github.com/user-attachments/assets/58259ac1-a42c-414d-8abc-dc9b8438f430" />
-# 🎓 Portafolio de Aprendizaje y Certificaciones | Learning & Certifications Portfolio
-
-# 🎓 Portafolio de Aprendizaje y Certificaciones | Learning & Certifications Portfolio
-
-¡Hola! Soy **Alejandro Gustavo Sabatini**.  
-Este repositorio documenta mi camino de formación continua, combinando teoría y práctica en tecnología.  
-_Hello! I am Alejandro Gustavo Sabatini. This repository documents my continuous learning path, combining theory and practice in technology._
 
 ---
 
@@ -23,7 +16,7 @@ _Hello! I am Alejandro Gustavo Sabatini. This repository documents my continuous
 - **Duración:** 4 horas | **Fecha:** 26/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
-- 📸 *[Imagen del certificado]*: `![Certificado IA Nuevo Programador](Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)`
+
 <img width="5556" height="4292" alt="Certificado Desarrollo con IA El nuevo Programador" src="https://github.com/user-attachments/assets/7532282f-1bd3-41ad-a63d-d8a6d8f4306c" />
 
 
