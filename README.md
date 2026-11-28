@@ -75,7 +75,7 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 
 
 ### 🚀 4. Python 3 paso a paso
-- **Organizado por:** Universidad Nacional Tecnológica - Buenos Aires
+- **Organizado por:** [Universidad Nacional Tecnológica - Buenos Aires](https://frba.utn.edu.ar/)
 - **Duración:** 30 horas | **Fecha:** 15/12/2022
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de programación con el lenguaje Python 3.
@@ -122,7 +122,7 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Description:** Development and practical application of Artificial Intelligence tools in programming.
 
 ### 🚀 4. Python 3 Step by Step
-- **Organized by:** Universidad Nacional Tecnológica - Buenos Aires
+- **Organized by:** [Universidad Nacional Tecnológica - Buenos Aires](https://frba.utn.edu.ar/)
 - **Duration:** 30 hours | **Date:** December 15, 2022
 - **Status:** ✅ Certificate of attendance obtained
 - **Description:** Development and practical application of programming with the Python 3 language.
