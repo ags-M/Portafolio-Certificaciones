@@ -59,6 +59,20 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Duración:** 6 horas | **Fecha:** 27/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
+<img width="5553" height="4292" alt="Certificado-Desarrollo-con-IA-de-cero-a-produccion" src="https://github.com/user-attachments/assets/2f7505f1-a5d4-4ece-bdae-b5e851c2f19e" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### 🚀 4. Python 3 paso a paso
 - **Organizado por:** Universidad Nacional Tecnológica - Buenos Aires
