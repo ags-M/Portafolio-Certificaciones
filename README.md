@@ -24,6 +24,22 @@ _Hello! I am Alejandro Gustavo Sabatini. This repository documents my continuous
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 - 📸 *[Imagen del certificado]*: `![Certificado IA Nuevo Programador](Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)`
+<img width="5556" height="4292" alt="Certificado Desarrollo con IA El nuevo Programador" src="https://github.com/user-attachments/assets/7532282f-1bd3-41ad-a63d-d8a6d8f4306c" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### 🚀 2. Desarrollo con IA: Programar con Agentes
 - **Organizado por:** Mouredev [BIGschool](https://thebigschool.com/)
