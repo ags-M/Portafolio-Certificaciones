@@ -8,110 +8,69 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 <img width="1274" height="743" alt="El_Nuevo_Programador" src="https://github.com/user-attachments/assets/58259ac1-a42c-414d-8abc-dc9b8438f430" />
 # 🎓 Portafolio de Aprendizaje y Certificaciones | Learning & Certifications Portfolio
 
+# 🎓 Portafolio de Aprendizaje y Certificaciones | Learning & Certifications Portfolio
+
 ¡Hola! Soy **Alejandro Gustavo Sabatini**.  
 Este repositorio documenta mi camino de formación continua, combinando teoría y práctica en tecnología.  
-*Hello! I am Alejandro Gustavo Sabatini. This repository documents my continuous learning path, combining theory and practice in technology.*
+_Hello! I am Alejandro Gustavo Sabatini. This repository documents my continuous learning path, combining theory and practice in technology._
 
 ---
 
 ## 🇪🇸 Certificaciones Obtenidas
 
-### 🚀 1. Desarrollo con IA- El Nuevo Programador
-- **Organizado por: Mouredev **[BIGschool](https://thebigschool.com/))
-- **Duración:** 4 horas
-- **Fecha:** 26/11/2026
+### 🚀 1. Desarrollo con IA: El Nuevo Programador
+- **Organizado por:** Mouredev [BIGschool](https://thebigschool.com/)
+- **Duración:** 4 horas | **Fecha:** 26/11/2026
+- **Estado:** ✅ Certificado de asistencia obtenido
+- **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
+- 📸 *[Imagen del certificado]*: `![Certificado IA Nuevo Programador](Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)`
+
+### 🚀 2. Desarrollo con IA: Programar con Agentes
+- **Organizado por:** Mouredev [BIGschool](https://thebigschool.com/)
+- **Duración:** 6 horas | **Fecha:** 27/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 
----
-
-## 🇺🇸 Certifications Obtained
-
-### 🚀 1. Free AI Development Course - The New Programmer
-- **Organized by:** Mouredev **[BIGschool](https://thebigschool.com/))
-- **Duration:** 4 hours
-- **Date:** November 26, 2026
-- **Status:** ✅ Certificate of attendance obtained
-- **Description:** The development and practical application of Artificial Intelligence tools in programming.
-
----
-## 🇪🇸 Certificaciones Obtenidas
-
-### 🚀 1. Desarrollo con IA- Programar con Agentes
-- **Organizado por: Mouredev **[BIGschool](https://thebigschool.com/))
-- **Duración:** 6 horas
-- **Fecha:** 27/11/2026
+### 🚀 3. Desarrollo con IA: Programar de cero a Producción
+- **Organizado por:** Mouredev [BIGschool](https://thebigschool.com/)
+- **Duración:** 6 horas | **Fecha:** 27/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 
----
-
-## 🇺🇸 Certifications Obtained
-
-### 🚀 1. AI Development - Programming with Agents
-- **Organized by:** Mouredev [BIGschool](https://thebigschool.com/)
-- **Duration:** 6 hours
-- **Date:** November 27, 2026
-- **Status:** ✅ Certificate of attendance obtained
-- **Description:** Development and practical application of Artificial Intelligence tools in programming.
-
----
-## 🇪🇸 Certificaciones Obtenidas
-
-### 🚀 1. Desarrollo con IA Programar de cero a Produccion
-- **Organizado por: Mouredev **[BIGschool](https://thebigschool.com/))
-- **Duración:** 6 horas
-- **Fecha:** 27/11/2026
-- **Estado:** ✅ Certificado de asistencia obtenido
-- **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
-
----
-
-## 🇺🇸 Certifications Obtained
-
-### 🚀 1. AI Development: Programming from Scratch to Production
-- **Organized by:** Mouredev [BIGschool](https://thebigschool.com/)
-- **Duration:** 6 hours
-- **Date:** November 27, 2026
-- **Status:** ✅ Certificate of attendance obtained
-- **Description:** Development and practical application of Artificial Intelligence tools in programming.
-
-## 🇪🇸 Certificaciones Obtenidas
-
-### 🚀 1. Python 3 paso a paso
-- **Organizado por:** [Universidad Nacional Tecnológica-Buenos Aires](https://sceu.frba.utn.edu.ar/e-learning/)
-- **Duración:** 30 horas
-- **Fecha:** 15/12/2022
+### 🚀 4. Python 3 paso a paso
+- **Organizado por:** Universidad Nacional Tecnológica - Buenos Aires
+- **Duración:** 30 horas | **Fecha:** 15/12/2022
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de programación con el lenguaje Python 3.
+- 📸 *[Imagen del certificado]*: `![Certificado Python](Certificacion-en-Python.png)`
 
 ---
 
 ## 🇺🇸 Certifications Obtained
 
-### 🚀 1. Python 3 Step by Step
-- **Organized by:** [Universidad Nacional Tecnológica-Buenos Aires](https://sceu.frba.utn.edu.ar/e-learning/)
-- **Duration:** 30 hours
-- **Date:** December 15, 2022
+### 🚀 1. AI Development: The New Programmer
+- **Organized by:** Mouredev [BIGschool](https://thebigschool.com/)
+- **Duration:** 4 hours | **Date:** November 26, 2026
+- **Status:** ✅ Certificate of attendance obtained
+- **Description:** Development and practical application of Artificial Intelligence tools in programming.
+
+### 🚀 2. AI Development: Programming with Agents
+- **Organized by:** Mouredev [BIGschool](https://thebigschool.com/)
+- **Duration:** 6 hours | **Date:** November 27, 2026
+- **Status:** ✅ Certificate of attendance obtained
+- **Description:** Development and practical application of Artificial Intelligence tools in programming.
+
+### 🚀 3. AI Development: Programming from Scratch to Production
+- **Organized by:** Mouredev [BIGschool](https://thebigschool.com/)
+- **Duration:** 6 hours | **Date:** November 27, 2026
+- **Status:** ✅ Certificate of attendance obtained
+- **Description:** Development and practical application of Artificial Intelligence tools in programming.
+
+### 🚀 4. Python 3 Step by Step
+- **Organized by:** Universidad Nacional Tecnológica - Buenos Aires
+- **Duration:** 30 hours | **Date:** December 15, 2022
 - **Status:** ✅ Certificate of attendance obtained
 - **Description:** Development and practical application of programming with the Python 3 language.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-*(Espacio reservado para el próximo certificado. Solo copia ambos bloques y agrega los nuevos datos aquí abajo)*
-  
-  
-
-
+---
+> 💡 **Nota:** _Espacio reservado para el próximo certificado. Solo copia ambos bloques (ES/EN) y agrega los nuevos datos aquí abajo._
