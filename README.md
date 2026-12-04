@@ -16,6 +16,7 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Duración:** 4 horas | **Fecha:** 26/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
+
 [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)
 
 
@@ -24,13 +25,15 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Duración:** 6 horas | **Fecha:** 27/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
-  [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20Programa%20con%20Agentes.png)
+  
+[Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20Programa%20con%20Agentes.png)
 
 ### 🚀 3. Desarrollo con IA: Programar de cero a Producción
 - **Organizado por:** Mouredev [BIGschool](https://thebigschool.com/)
 - **Duración:** 6 horas | **Fecha:** 27/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
+
 [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20de%20cero%20a%20produccion.png)
 
 ### 🚀 4. Python 3 paso a paso
@@ -38,25 +41,8 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Duración:** 30 horas | **Fecha:** 15/12/2022
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de programación con el lenguaje Python 3.
+  
 [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificacion-en-Python.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ---
 
