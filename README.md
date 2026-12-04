@@ -17,23 +17,6 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 
-[Ver_Certificado](https://github.com/ags-M/Portafolio-Certificaciones/tree/main)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### 🚀 2. Desarrollo con IA: Programar con Agentes
 - **Organizado por:** Mouredev [BIGschool](https://thebigschool.com/)
 - **Duración:** 6 horas | **Fecha:** 27/11/2026
