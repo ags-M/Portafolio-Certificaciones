@@ -17,7 +17,7 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 
-[Ver_Certificado]<img width="5556" height="4292" alt="Certificado Desarrollo con IA El nuevo Programador" src="https://github.com/user-attachments/assets/7532282f-1bd3-41ad-a63d-d8a6d8f4306c" />
+[Ver_Certificado](<img width="5556" height="4292" alt="Certificado Desarrollo con IA El nuevo Programador" src="https://github.com/user-attachments/assets/7532282f-1bd3-41ad-a63d-d8a6d8f4306c" />)
 
 
 
