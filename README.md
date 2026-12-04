@@ -79,6 +79,16 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Duración:** 30 horas | **Fecha:** 15/12/2022
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de programación con el lenguaje Python 3.
+
+<img width="1064" height="727" alt="Certificacion-en-Python" src="https://github.com/user-attachments/assets/177ca841-9dd9-4bf8-9e1e-96da391c055c" />
+
+
+
+
+
+
+
+
   
 [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificacion-en-Python.png)
 
