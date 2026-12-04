@@ -38,7 +38,7 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Duración:** 30 horas | **Fecha:** 15/12/2022
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de programación con el lenguaje Python 3.
-<img width="1064" height="727" alt="image" src="https://github.com/user-attachments/assets/467211d7-f786-4be5-b0ca-d4423219c3bd" />
+[Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificacion-en-Python.png)
 
 
 
