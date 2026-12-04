@@ -17,7 +17,7 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 
-[Certificado-Alejandro-Gustavo-Sabatini-c5a5baa3f4.pdf](https://github.com/user-attachments/files/35885251/Certificado-Alejandro-Gustavo-Sabatini-c5a5baa3f4.pdf)
+
 
 
 
