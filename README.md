@@ -7,7 +7,7 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 
 <img width="2672" height="1552" alt="El_nuevo_Desarrollador_con_IA" src="https://github.com/user-attachments/assets/be28a5d9-cdc3-45d4-a5f1-2278e8c21b4a" />
 
-## Imagen tomada del curso de Desarrollo con IA -El nuevo Programador - y cambios realizados por mi autoria con QWEN IA
+<small>Imagen tomada del curso de Desarrollo con IA -El nuevo Programador - y cambios realizados por mi autoria con QWEN IA
 Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)
 ---
 
