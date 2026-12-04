@@ -16,7 +16,7 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 - **Duración:** 4 horas | **Fecha:** 26/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
-
+Certificado Desarrollo con IA El nuevo Programador.png
 ### 🚀 2. Desarrollo con IA: Programar con Agentes
 - **Organizado por:** Mouredev [BIGschool](https://thebigschool.com/)
 - **Duración:** 6 horas | **Fecha:** 27/11/2026
