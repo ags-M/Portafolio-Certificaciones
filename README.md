@@ -19,22 +19,12 @@ Este repositorio documenta mi camino de formación continua, combinando teoría 
 [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)
 
 
-
-
-
-
-
-
-
-
-
-
 ### 🚀 2. Desarrollo con IA: Programar con Agentes
 - **Organizado por:** Mouredev [BIGschool](https://thebigschool.com/)
 - **Duración:** 6 horas | **Fecha:** 27/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
-<img width="5556" height="4292" alt="Certificado Desarrollo con IA Programa con Agentes" src="https://github.com/user-attachments/assets/a4ca0c28-4d91-4883-8e8f-af1e86351a3c" />
+  [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)
 
 
 
