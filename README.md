@@ -59,6 +59,19 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 
+<img width="5553" height="4292" alt="Certificado-Desarrollo-con-IA-de-cero-a-produccion" src="https://github.com/user-attachments/assets/98ed32cb-f671-4cd9-84f9-f56cb17fb1f6" />
+
+
+
+
+
+
+
+
+
+
+
+
 [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20de%20cero%20a%20produccion.png)
 
 ### 🚀 4. Python 3 paso a paso
