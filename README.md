@@ -97,8 +97,8 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Duración:** 6 horas | **Fecha:** 7/12/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Curso de IA. El nuevo ChatGPT
-- 
-- [Certificado-Alejandro-Gustavo-Sabatini-b30c372c10.pdf](https://github.com/user-attachments/files/35996104/Certificado-Alejandro-Gustavo-Sabatini-b30c372c10.pdf)
+
+[Certificado-Alejandro-Gustavo-Sabatini.pdf](https://github.com/user-attachments/files/35996273/Certificado-Alejandro-Gustavo-Sabatini.pdf)
 
 
 
@@ -112,7 +112,8 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 
 
 
-[Certificado]
+
+[Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado-Alejandro-Gustavo-Sabatini.pdf)
 
 
 
