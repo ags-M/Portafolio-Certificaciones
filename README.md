@@ -18,6 +18,7 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Duración:** 4 horas | **Fecha:** 26/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
+- 
 <img width="5556" height="4292" alt="Certificado Desarrollo con IA El nuevo Programador" src="https://github.com/user-attachments/assets/8baec430-03c5-4571-bae3-ef07fc608c98" />
 
 
@@ -154,10 +155,10 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Description:** Development and practical application of programming with the Python 3 language.
 
 🚀 5. Introduction to AI Course
-Organized by: Jon_Hernández [BIGschool](https://thebigschool.com/)
-Duration: 6 hours | Date: December 7, 2026
-Status: ✅ Certificate of attendance obtained
-Description: AI Course. The new ChatGPT
+- **Organized by: Jon_Hernández [BIGschool](https://thebigschool.com/)
+- **Duration: 6 hours | Date: December 7, 2026
+- **Status: ✅ Certificate of attendance obtained
+- **Description: AI Course. The new ChatGPT
 
 
 
