@@ -92,6 +92,37 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
   
 [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificacion-en-Python.png)
 
+### 🚀 5. Curso de iniciación a la IA
+- **Organizado por:** Jon_Hernández [BIGschool](https://thebigschool.com/)
+- **Duración:** 6 horas | **Fecha:** 7/12/2026
+- **Estado:** ✅ Certificado de asistencia obtenido
+- **Descripción:** Curso de IA. El nuevo ChatGPT
+- 
+- [Certificado-Alejandro-Gustavo-Sabatini-b30c372c10.pdf](https://github.com/user-attachments/files/35996104/Certificado-Alejandro-Gustavo-Sabatini-b30c372c10.pdf)
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Certificado]
+
+
+
+
+
+
+
+
+
+
 ---
 
 ## 🇺🇸 Certifications Obtained
