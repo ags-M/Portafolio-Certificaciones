@@ -153,5 +153,19 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Status:** ✅ Certificate of attendance obtained
 - **Description:** Development and practical application of programming with the Python 3 language.
 
+🚀 5. Introduction to AI Course
+Organized by: Jon_Hernández [BIGschool](https://thebigschool.com/)
+Duration: 6 hours | Date: December 7, 2026
+Status: ✅ Certificate of attendance obtained
+Description: AI Course. The new ChatGPT
+
+
+
+
+
+
+
+
+
 ---
 > 💡 **Nota:** _Espacio reservado para el próximo certificado. Solo copia ambos bloques (ES/EN) y agrega los nuevos datos aquí abajo._
