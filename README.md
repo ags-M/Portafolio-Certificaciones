@@ -115,7 +115,7 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 
 
 
-[Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Captura%20de%20pantalla%20-2026-12-07%2015-21-17.png)
+[Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20El%20nuevo%20ChatGPT.png)
 
 
 
