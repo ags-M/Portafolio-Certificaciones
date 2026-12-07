@@ -98,7 +98,7 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Curso de IA. El nuevo ChatGPT
 
-[Certificado-Alejandro-Gustavo-Sabatini.pdf](https://github.com/user-attachments/files/35996273/Certificado-Alejandro-Gustavo-Sabatini.pdf)
+
 
 
 
