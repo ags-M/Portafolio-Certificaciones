@@ -99,7 +99,8 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Curso de IA. El nuevo ChatGPT
 
-<img width="561" height="415" alt="Captura de pantalla -2026-12-07 15-21-17" src="https://github.com/user-attachments/assets/d0871609-4e3c-4d8f-9f1e-d744f05c5ef9" />
+<img width="561" height="415" alt="Captura de pantalla -2026-12-07 15-21-17" src="https://github.com/user-attachments/assets/d8962d60-6974-47f6-b1e1-6c5f91584e13" />
+
 
 
 
