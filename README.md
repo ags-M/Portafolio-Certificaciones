@@ -97,7 +97,7 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Organizado por:** Jon_Hernández [BIGschool](https://thebigschool.com/)
 - **Duración:** 6 horas | **Fecha:** 7/12/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
-- **Descripción:** Curso de IA. El nuevo ChatGPT
+- **Descripción:** Curso de IA. El nuevo ChatGPT -Work-
 
 <img width="561" height="415" alt="Captura de pantalla -2026-12-07 15-21-17" src="https://github.com/user-attachments/assets/d8962d60-6974-47f6-b1e1-6c5f91584e13" />
 
@@ -159,7 +159,7 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Organized by: Jon_Hernández [BIGschool](https://thebigschool.com/)
 - **Duration: 6 hours | Date: December 7, 2026
 - **Status: ✅ Certificate of attendance obtained
-- **Description: AI Course. The new ChatGPT
+- **Description: AI Course. The new ChatGPT -Work-
 
 
 
