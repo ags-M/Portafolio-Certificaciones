@@ -19,7 +19,7 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 - 
-<img width="5556" height="4292" alt="Certificado Desarrollo con IA El nuevo Programador" src="https://github.com/user-attachments/assets/8baec430-03c5-4571-bae3-ef07fc608c98" />
+<img width="561" height="415" alt="Certificado Desarrollo con IA El nuevo Programador" src="https://github.com/user-attachments/assets/8baec430-03c5-4571-bae3-ef07fc608c98" />
 
 
 
@@ -41,7 +41,7 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 
-<img width="5556" height="4292" alt="Certificado Desarrollo con IA Programa con Agentes" src="https://github.com/user-attachments/assets/c4d677a4-d832-45fc-8f5d-5e65f3e4150a" />
+<img width="561" height="415" alt="Certificado Desarrollo con IA Programa con Agentes" src="https://github.com/user-attachments/assets/c4d677a4-d832-45fc-8f5d-5e65f3e4150a" />
 
 
 
@@ -60,7 +60,7 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
 
-<img width="5553" height="4292" alt="Certificado-Desarrollo-con-IA-de-cero-a-produccion" src="https://github.com/user-attachments/assets/98ed32cb-f671-4cd9-84f9-f56cb17fb1f6" />
+<img width="561" height="415" alt="Certificado-Desarrollo-con-IA-de-cero-a-produccion" src="https://github.com/user-attachments/assets/98ed32cb-f671-4cd9-84f9-f56cb17fb1f6" />
 
 
 
