@@ -18,9 +18,10 @@ Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/
 - **Duración:** 4 horas | **Fecha:** 26/11/2026
 - **Estado:** ✅ Certificado de asistencia obtenido
 - **Descripción:** Desarrollo y aplicación práctica de herramientas de Inteligencia Artificial en la programación.
-- 
-<img width="561" height="415" alt="Certificado Desarrollo con IA El nuevo Programador" src="https://github.com/user-attachments/assets/8baec430-03c5-4571-bae3-ef07fc608c98" />
 
+<div align="center"
+<img width="561" height="415" alt="Certificado Desarrollo con IA El nuevo Programador" src="https://github.com/user-attachments/assets/8baec430-03c5-4571-bae3-ef07fc608c98" />
+</div>
 
 
 
